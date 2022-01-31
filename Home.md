@@ -21,3 +21,5 @@ This subsystem is the heart of the probe. It is responsible for the telemetry an
 ### Detailed Block Diagram
 
 ### Task List
+
+### Notes and Optimizations
