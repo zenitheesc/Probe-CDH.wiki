@@ -7,3 +7,17 @@ This subsystem is the heart of the probe. It is responsible for the telemetry an
  - Syncing Date Time
  - Gather information from the other subsystems
  - Backing up essential info
+
+## Hardware
+
+## Software
+
+### General Block Diagram
+
+### Telemetry Description
+
+### Command List
+
+### Detailed Block Diagram
+
+### Task List
