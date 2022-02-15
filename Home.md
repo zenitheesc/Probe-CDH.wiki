@@ -13,12 +13,17 @@ This subsystem is the heart of the probe. It is responsible for the telemetry an
 ## Software
 
 ### General Block Diagram
+![diagrama de pacotes](https://i.imgur.com/GiA65YF.png)
 
 ### Telemetry Description
-
+![diagarma de telemetria](https://i.imgur.com/5BqsYrq.png)
 ### Command List
 
 ### Detailed Block Diagram
+![detailed diagram](https://i.imgur.com/ymb6hvT.png)
+
+### Unecessarily Detailed Diagram
+![unecessary diagram](https://i.imgur.com/2AasabR.png)
 
 ### Task List
 
